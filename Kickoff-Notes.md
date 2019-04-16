@@ -22,5 +22,5 @@ Keine Ausarbeitung!
 
 # Ressourcen
 
-* TPC-DS Paper
-* Bibel (?)
+* [TPC-DS Paper](http://www.tpc.org/tpcds/presentations/tpcds_workload_analysis.pdf)
+* [TPC-DS Specification/Bibel](http://www.tpc.org/tpc_documents_current_versions/pdf/tpc-ds_v2.10.1.pdf)
