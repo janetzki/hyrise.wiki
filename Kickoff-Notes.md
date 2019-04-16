@@ -7,7 +7,7 @@
 
 Keine Ausarbeitung!
 
-# Projektfahrplan
+## Projektfahrplan
 
 1. TPC-DS Benchmark ans Laufen bekommen
 2. Spezialisierung vornehmen: z.B. Parallelisierung, SQL, Optimizer...
