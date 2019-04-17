@@ -1,5 +1,5 @@
 Welcome to the hyrise wiki!
 
-# Links
+## Links
 
 * https://medium.com/hyrise
